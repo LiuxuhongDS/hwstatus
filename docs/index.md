@@ -17,7 +17,7 @@ flagged in color.
 
 ## Install
 
-You need Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+You need Python 3.10+ and [uv](https://docs.astral.sh/uv/).
 
 ```
 uv tool install "git+https://github.com/LiuxuhongDS/hwstatus.git"

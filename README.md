@@ -7,7 +7,7 @@ you still owe.
 
 ## Usage
 
-Install it (Python 3.11+ and [uv](https://docs.astral.sh/uv/)):
+Install it (Python 3.10+ and [uv](https://docs.astral.sh/uv/)):
 
 ```
 uv tool install "git+https://github.com/LiuxuhongDS/hwstatus.git"

@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Scan your course folders for TODO files and see what homework is left, by due date."
 readme = "README.md"
 authors = [{ name = "Liuxuhong Zhao" }]
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
